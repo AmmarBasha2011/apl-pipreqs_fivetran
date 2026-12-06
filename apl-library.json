@@ -1,0 +1,20 @@
+{
+  "name": "pipreqs_fivetran",
+  "package": "pipreqs-fivetran",
+  "version": "1.0.0",
+  "title": "مكتبة pipreqs_fivetran — مكتبة pipreqs للغة APL للغة APL",
+  "description": "مكتبة pipreqs للغة APL. كلمات عربية للغة APL تلف حزمة pipreqs.",
+  "entry": "pipreqs_fivetran_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipreqs-fivetran"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipreqs_fivetran"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipreqs_fivetran"
+}
